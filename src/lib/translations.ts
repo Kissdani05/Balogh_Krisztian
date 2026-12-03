@@ -14,10 +14,13 @@ export const translations = {
       services: "Szolgáltatások",
       myWork: "Munkáim",
       contact: "Kapcsolat",
-      callNow: "📞 Hívjon most"
+      callNow: "📞 Hívjon most",
+      language: "Nyelv",
+      menu: "Menü",
+      currentLanguage: "Jelenlegi nyelv"
     },
     hero: {
-      location: "Magyarország területén",
+      location: "Egész Magyarországon és Európában",
       title: "Megbízható",
       badges: {
         payment: "Bankkártyás fizetés lehetséges",
@@ -30,7 +33,8 @@ export const translations = {
       callableHours: "Hívható a hét minden napján éjjel-nappal",
       completedWorks: "elvégzett munka",
       yearsExperience: "év tapasztalat",
-      satisfiedClients: "elégedett ügyfél"
+      satisfiedClients: "elégedett ügyfél",
+      imageAlt: "Felszerelt LED világítás egy felújítás alatt álló irodában"
     },
     ticker: [
       "Lakóépületek",
@@ -45,8 +49,9 @@ export const translations = {
       label: "Rólam",
       name: "Balogh Krisztián",
       title: "villanyszerelő",
+      imageAlt: "Balogh Krisztián kábeltálcákat szerel egy épülő csarnokban",
       description1:
-        "2020 óta foglalkozom lakossági és ipari villanyszereléssel az ország egész területén.",
+        "2020 óta foglalkozom lakossági és ipari villanyszereléssel egész Magyarországon és Európában.",
       description2:
         "Lakások, családi házak, irodák és ipari létesítmények teljes körű villamos kivitelezését vállalom. Minden munkát precízen és megbízhatóan végzek, kiemelt figyelmet fordítva a biztonságra és a minőségi kivitelezésre. Fontos számomra, hogy ügyfeleim hosszú távon is biztonságos és stabil elektromos rendszert használhassanak.",
       badges: {
@@ -82,7 +87,7 @@ export const translations = {
         },
         warranty: {
           title: "Garancia & felújítás",
-          desc: "Garanciát vállalok minden munkára, saját szerszámokkal. Otthon felújítást az EU egész területén vállalok — bárhol számíthat rám."
+          desc: "Minden munkára garanciát vállalok, saját szerszámokkal dolgozom. Otthonfelújítást az EU egész területén vállalok — bárhol számíthat rám."
         }
       }
     },
@@ -134,17 +139,17 @@ export const translations = {
       area: "Munkaterület",
       hours: "Munkaidő",
       communication: "Egyeztetés",
-      phoneTime: "Hívható a hét minden napján éjjel-nappal",
-      areaCity: "Magyarország területén",
-      areaDesc: "Magyarország területén, de Európa-szinten is",
-      workHours: "Hívható a hét minden napján éjjel-nappal",
-      workHoursDetail: "",
+      phoneTime: "Éjjel-nappal hívható",
+      areaCity: "Egész Magyarország",
+      areaDesc: "Európa-szerte is vállalok munkát",
+      workHours: "Hétfőtől vasárnapig, 0–24",
+      workHoursDetail: "Hétvégén és ünnepnapokon is",
       callOrSms: "Hívjon, írjon SMS-t",
       callBack: "Visszahívom, ha nem érek rá"
     },
     footer: {
       name: "Balogh Krisztián — Villanyszerelő",
-      location: "Magyarország területén",
+      location: "Egész Magyarország és Európa",
       copyright: "© 2026 · Minden jog fenntartva"
     }
   },
@@ -155,10 +160,13 @@ export const translations = {
       services: "Services",
       myWork: "My Work",
       contact: "Contact",
-      callNow: "📞 Call Now"
+      callNow: "📞 Call Now",
+      language: "Language",
+      menu: "Menu",
+      currentLanguage: "Current language"
     },
     hero: {
-      location: "Within Hungary",
+      location: "All of Hungary and Europe",
       title: "Reliable",
       badges: {
         payment: "Card payments accepted",
@@ -171,23 +179,25 @@ export const translations = {
       callableHours: "Available 24/7",
       completedWorks: "completed works",
       yearsExperience: "years experience",
-      satisfiedClients: "satisfied clients"
+      satisfiedClients: "satisfied clients",
+      imageAlt: "Installed LED lighting in an office under renovation"
     },
     ticker: [
       "Residential buildings",
       "Industrial facilities",
       "Smart home systems",
-      "Circuit breaker replacement",
+      "Distribution board replacement",
       "Solar systems",
-      "Error fixing",
+      "Troubleshooting",
       "LED lighting"
     ],
     about: {
       label: "About",
       name: "Balogh Krisztián",
       title: "electrician",
+      imageAlt: "Krisztián Balogh installing cable trays in a hall under construction",
       description1:
-        "Since 2020, I have been doing residential and industrial electrical work across the whole country.",
+        "Since 2020, I have been doing residential and industrial electrical work throughout Hungary and across Europe.",
       description2:
         "I undertake complete electrical installations for apartments, family houses, offices and industrial facilities. I carry out every job precisely and reliably, with a strong focus on safety and quality workmanship. My goal is for clients to use a safe and stable electrical system in the long term.",
       badges: {
@@ -240,7 +250,7 @@ export const translations = {
           desc: "Installation and maintenance of electrical networks in offices, factories and retail spaces."
         },
         {
-          title: "Circuit breaker replacement",
+          title: "Distribution board replacement",
           desc: "Replacement and expansion of main and sub-distributors, residual current devices, overvoltage protection systems installation."
         },
         {
@@ -253,7 +263,7 @@ export const translations = {
         },
         {
           title: "Emergency troubleshooting",
-          desc: "Power outages, short circuits, burnt distributors — fast service — even on weekends if needed."
+          desc: "Power outages, short circuits, burnt-out distribution boards — fast call-out, even on weekends if needed."
         }
       ]
     },
@@ -269,23 +279,23 @@ export const translations = {
     },
     contact: {
       label: "Contact",
-      title: "Contact with confidence",
+      title: "Get in touch",
       subtitle: "Call and let's discuss the details. I offer free on-site surveys.",
       phone: "Phone",
       area: "Work area",
       hours: "Working hours",
       communication: "Communication",
-      phoneTime: "Available 24/7",
-      areaCity: "Throughout Hungary",
-      areaDesc: "Throughout Hungary, and across Europe as well",
-      workHours: "Available 24/7",
-      workHoursDetail: "",
+      phoneTime: "Call any time, day or night",
+      areaCity: "All of Hungary",
+      areaDesc: "I also take on work across Europe",
+      workHours: "Monday to Sunday, 0–24",
+      workHoursDetail: "Weekends and holidays too",
       callOrSms: "Call or send SMS",
       callBack: "I'll call back if I'm not available"
     },
     footer: {
       name: "Balogh Krisztián — Electrician",
-      location: "Within Hungary",
+      location: "All of Hungary and Europe",
       copyright: "© 2026 · All rights reserved"
     }
   },
@@ -296,10 +306,13 @@ export const translations = {
       services: "Dienstleistungen",
       myWork: "Meine Arbeiten",
       contact: "Kontakt",
-      callNow: "📞 Jetzt Anrufen"
+      callNow: "📞 Jetzt anrufen",
+      language: "Sprache",
+      menu: "Menü",
+      currentLanguage: "Aktuelle Sprache"
     },
     hero: {
-      location: "Innerhalb Ungarns",
+      location: "In ganz Ungarn und Europa",
       title: "Zuverlässiger",
       badges: {
         payment: "Kartenzahlung möglich",
@@ -312,13 +325,14 @@ export const translations = {
       callableHours: "Rund um die Uhr erreichbar",
       completedWorks: "abgeschlossene Arbeiten",
       yearsExperience: "Jahre Erfahrung",
-      satisfiedClients: "zufriedene Kunden"
+      satisfiedClients: "zufriedene Kunden",
+      imageAlt: "Installierte LED-Beleuchtung in einem Büro im Umbau"
     },
     ticker: [
       "Wohngebäude",
       "Industrieanlagen",
       "Smart-Home-Systeme",
-      "Schaltertausch",
+      "Verteilertausch",
       "Solaranlagen",
       "Fehlerbehebung",
       "LED-Beleuchtung"
@@ -327,8 +341,9 @@ export const translations = {
       label: "Über mich",
       name: "Balogh Krisztián",
       title: "Elektriker",
+      imageAlt: "Krisztián Balogh montiert Kabeltrassen in einer Halle im Bau",
       description1:
-        "Seit 2020 führe ich Wohn- und Industrieelektroarbeiten im ganzen Land durch.",
+        "Seit 2020 führe ich Elektroarbeiten in Wohn- und Industriegebäuden in ganz Ungarn und europaweit durch.",
       description2:
         "Ich übernehme komplette Elektroinstallationen für Wohnungen, Einfamilienhäuser, Büros und Industrieanlagen. Jede Arbeit führe ich präzise und zuverlässig aus, mit besonderem Fokus auf Sicherheit und hochwertige Ausführung. Mein Ziel ist, dass meine Kunden langfristig ein sicheres und stabiles elektrisches System nutzen können.",
       badges: {
@@ -381,7 +396,7 @@ export const translations = {
           desc: "Installation und Wartung von Stromnetzen in Büros, Fabriken und Einzelhandelsflächen."
         },
         {
-          title: "Schaltertausch",
+          title: "Verteilertausch",
           desc: "Austausch und Erweiterung von Haupt- und Unterverteilern, Fehlerstromschutzschalter, Installation von Überspannungsschutzanlagen."
         },
         {
@@ -394,7 +409,7 @@ export const translations = {
         },
         {
           title: "Notfall-Fehlerbehebung",
-          desc: "Stromausfälle, Kurzschlüsse, durchgebrannte Verteiler — schnelle Dienste — auch am Wochenende bei Bedarf."
+          desc: "Stromausfälle, Kurzschlüsse, durchgebrannte Verteiler — schnelle Anfahrt, bei Bedarf auch am Wochenende."
         }
       ]
     },
@@ -410,23 +425,23 @@ export const translations = {
     },
     contact: {
       label: "Kontakt",
-      title: "Kontaktieren Sie mich mit Vertrauen",
+      title: "Nehmen Sie Kontakt auf",
       subtitle: "Rufen Sie an und lassen Sie uns die Details besprechen. Ich biete kostenlose Vor-Ort-Inspektionen an.",
       phone: "Telefon",
       area: "Arbeitsgebiet",
       hours: "Arbeitszeit",
       communication: "Kommunikation",
-      phoneTime: "Rund um die Uhr erreichbar",
+      phoneTime: "Tag und Nacht erreichbar",
       areaCity: "In ganz Ungarn",
-      areaDesc: "In ganz Ungarn, aber auch europaweit",
-      workHours: "Rund um die Uhr erreichbar",
-      workHoursDetail: "",
+      areaDesc: "Ich arbeite auch europaweit",
+      workHours: "Montag bis Sonntag, 0–24 Uhr",
+      workHoursDetail: "Auch an Wochenenden und Feiertagen",
       callOrSms: "Rufen Sie an oder senden Sie SMS",
       callBack: "Ich rufe zurück, wenn ich nicht verfügbar bin"
     },
     footer: {
       name: "Balogh Krisztián — Elektriker",
-      location: "Innerhalb Ungarns",
+      location: "Ganz Ungarn und Europa",
       copyright: "© 2026 · Alle Rechte vorbehalten"
     }
   }

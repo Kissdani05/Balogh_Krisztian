@@ -201,7 +201,7 @@ export default function Home() {
   return (
     <>
       {/* NAV */}
-      <nav className={scrolled ? "scrolled" : ""}>
+      <nav className={[scrolled ? "scrolled" : "", mobileMenuOpen ? "menu-open" : ""].filter(Boolean).join(" ")}>
         <div className="nav-inner">
           <a href="#" className="nav-logo">
             Balogh Krisztián <span>villanyszerelő</span>
@@ -262,7 +262,7 @@ export default function Home() {
               </a>
             </li>
             <li className="nav-mobile-language">
-              <span className="nav-mobile-language-label">Nyelv</span>
+              <span className="nav-mobile-language-label">{t.nav.language}</span>
               <div className="nav-mobile-language-options">
                 {(Object.keys(LANGUAGES) as Language[]).map((lang) => (
                   <button
@@ -287,7 +287,7 @@ export default function Home() {
               onClick={() => setLangDropdownOpen(!langDropdownOpen)}
               className="lang-dropdown-toggle"
               title={LANGUAGES[language].name}
-              aria-label={`Current language: ${LANGUAGES[language].name}`}
+              aria-label={`${t.nav.currentLanguage}: ${LANGUAGES[language].name}`}
               aria-expanded={langDropdownOpen}
             >
               {LANGUAGES[language].flag}
@@ -312,7 +312,8 @@ export default function Home() {
           <button
             className={`burger ${mobileMenuOpen ? "open" : ""}`}
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            aria-label="Menü"
+            aria-label={t.nav.menu}
+            aria-expanded={mobileMenuOpen}
           >
             <span></span>
             <span></span>
@@ -362,7 +363,7 @@ export default function Home() {
         <div className="hero-img reveal-right">
           <img
             src="/PNG%20to%20WEBP%20Conversion.webp"
-            alt="Balogh Krisztián villanyszerelő munkában"
+            alt={t.hero.imageAlt}
           />
           <div className="hero-stats" ref={statsRef}>
             <div className="hstat">
@@ -403,7 +404,7 @@ export default function Home() {
           <div className="about-img-wrap reveal-left">
             <img
               src="/PNG%20to%20WEBP.bd5.webp"
-              alt="Elektromos panel"
+              alt={t.about.imageAlt}
             />
           </div>
           <div className="about-content">
@@ -584,12 +585,19 @@ export default function Home() {
           <p>{t.footer.location} · <a href="tel:+36309401184">+36 30 940 1184</a></p>
           <div className="footer-socials">
             {FOOTER_SOCIALS.map((social) => (
-              <a key={social.label} href={social.href} className="fsoc" aria-label={social.label}>
+              <a
+                key={social.label}
+                href={social.href}
+                className="fsoc"
+                aria-label={social.label}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <SocialIcon name={social.label} />
               </a>
             ))}
           </div>
-          <p className="copy">© 2026 · Minden jog fenntartva</p>
+          <p className="copy">{t.footer.copyright}</p>
         </div>
       </footer>
     </>

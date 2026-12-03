@@ -21,6 +21,8 @@
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
+/* Mentett angol/német nyelvnél rejtve marad, amíg át nem vált (max. 2,5 mp) */
+html.lang-pending body { visibility: hidden; }
 
 body {
   background: var(--bg);
@@ -232,6 +234,7 @@ nav.menu-open {
 }
 
 .hero-sub {
+  white-space: pre-line;
   font-size: 17px; color: var(--mid);
   line-height: 1.75; margin-bottom: 36px;
   max-width: 440px;
