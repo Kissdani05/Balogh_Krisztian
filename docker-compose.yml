@@ -7,7 +7,7 @@ services:
       - "3000:3000"
     environment:
       NODE_ENV: production
-      DATABASE_URL: postgresql://postgres:postgres@db:5432/weboldal?schema=public
+      DATABASE_URL: postgresql://postgres:${POSTGRES_PASSWORD:?Allitsd be a POSTGRES_PASSWORD-ot a .env fajlban}@db:5432/weboldal?schema=public
       NEXT_PUBLIC_APP_NAME: Balogh Krisztian Weboldal
     depends_on:
       db:
@@ -19,9 +19,10 @@ services:
     environment:
       POSTGRES_DB: weboldal
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Allitsd be a POSTGRES_PASSWORD-ot a .env fajlban}
     ports:
-      - "5432:5432"
+      # Csak a gépről érhető el, kívülről nem
+      - "127.0.0.1:5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
